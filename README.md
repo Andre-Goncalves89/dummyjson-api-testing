@@ -25,7 +25,7 @@ O propósito deste projeto é demonstrar a capacidade de:
 
 ## 🚀 Como executar este projeto
 1. **Clone este repositório:**
-   `git clone https://github.com/SEU-USUARIO/dummyjson-api-testing.git`
+   `git clone https://github.com/Andre-Goncalves89/dummyjson-api-testing`
 2. **Importe no Postman:**
    - Importe o arquivo `collection-dummyJSON.json` na aba *Collections*.
    - Importe o arquivo `DummyJSON - DEV.postman_environment.json` na aba *Environments*.
